@@ -1,17 +1,17 @@
 class Ped < Formula
   desc "The pedestrian text editor"
   homepage "https://github.com/davidledwards/ped"
-  version "0.43.3"
+  version "0.44.0"
   url_prefix = "https://github.com/davidledwards/ped/releases/download/v#{version}/ped-#{version}"
 
   on_macos do
     on_arm do
       url "#{url_prefix}-aarch64-apple-darwin.tar.gz"
-      sha256 "4e99c9e14f504872bf164ef4c6b28fc6321ef9e530b3d0ae1c676ca330eb3ba2" # aarch64-apple-darwin
+      sha256 "6cd0c9476d53e19fa83e436a2b0c44af6114d1a9bc3a8483b5d0294761b76b00" # aarch64-apple-darwin
     end
     on_intel do
       url "#{url_prefix}-x86_64-apple-darwin.tar.gz"
-      sha256 "a8d747ab69cd681db3537711cfa3dda562dff69b198eb283920a3603f4c81caf" # x86_64-apple-darwin
+      sha256 "8d2c8251e2cd400cb8a80eb10de4fb43f847eebdeeb4ba83b445d4bf1c8cf787" # x86_64-apple-darwin
     end
   end
 
@@ -19,10 +19,10 @@ class Ped < Formula
     on_intel do
       if Hardware::CPU.is_64_bit?
         url "#{url_prefix}-x86_64-unknown-linux-gnu.tar.gz"
-        sha256 "6c106d093669d2844df65f7a3513865d01f64d410680afb4186c2d60117d3887" # x86_64-unknown-linux-gnu
+        sha256 "089b01297e5ca23e850846f3516d4f62cfd8f6188e42174d6f4f6936238d14a7" # x86_64-unknown-linux-gnu
       else
         url "#{url_prefix}-i686-unknown-linux-gnu.tar.gz"
-        sha256 "0a29dbd00d4a9511c728171316c606ef89de2cc30b95a347ae0a5746ce6df76e" # i686-unknown-linux-gnu
+        sha256 "a8ed678a9d9c52e94722204a721b5c65f5b66306fff19ad690e75fcef81c6c27" # i686-unknown-linux-gnu
       end
     end
   end
